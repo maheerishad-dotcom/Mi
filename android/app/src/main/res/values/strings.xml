@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maheer Earning</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_message">Please check your connection and try again to load Maheer Earning. / براہ کرم اپنا انٹرنیٹ چیک کریں اور دوبارہ کوشش کریں۔</string>
+    <string name="retry_button">Try Again</string>
+</resources>

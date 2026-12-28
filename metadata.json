@@ -1,0 +1,6 @@
+{
+  "name": "Maheer Earning",
+  "description": "A bilingual (English & Urdu) Android-ready rewards application with daily login streaks, tasks, Google AdMob test rewarded ads, referrals, Easypaisa & JazzCash withdrawals, and a full admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

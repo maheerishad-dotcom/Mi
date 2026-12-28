@@ -1,0 +1,18 @@
+{
+  "name": "Maheer Earning",
+  "short_name": "Maheer Earning",
+  "description": "Bilingual Urdu & English rewards wallet with daily streaks, tasks, referrals, and AdMob test rewarded ads.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070B09",
+  "theme_color": "#070B09",
+  "icons": [
+    {
+      "src": "/src/assets/images/maheer_logo_mark_1798456165164.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

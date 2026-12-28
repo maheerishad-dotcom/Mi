@@ -1,0 +1,19 @@
+# Copy this file to `android/admob.properties` (kept out of git).
+#
+# During development & testing, ALWAYS keep ADMOB_USE_TEST_ADS=true and ADMOB_APPROVED=false.
+# Debug builds automatically enforce Google's official test IDs:
+#   Test App ID:           ca-app-pub-3940256099942544~3347511713
+#   Test Rewarded Unit ID: ca-app-pub-3940256099942544/5224354917
+
+# Switch BOTH lines below ONLY after Google AdMob approves your app
+# and you are ready to build the final signed release APK/AAB:
+ADMOB_USE_TEST_ADS=true
+ADMOB_APPROVED=false
+
+# Your configured Maheer Earning AdMob IDs:
+ADMOB_APP_ID=ca-app-pub-3824433600985393~3198327483
+ADMOB_REWARDED_AD_UNIT_ID=ca-app-pub-3824433600985393/7731158389
+
+# Hosted HTTPS URL of your Maheer Earning backend/web app
+# (For local emulator testing in debug builds, you can also use http://10.0.2.2:3000)
+MAHEER_APP_URL=https://ais-pre-5mhwl6f4eaf7dno7t76kym-249586235987.asia-northeast1.run.app

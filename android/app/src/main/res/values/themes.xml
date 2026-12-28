@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MaheerEarning" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/maheer_emerald</item>
+        <item name="colorOnPrimary">@color/maheer_canvas</item>
+        <item name="colorSecondary">@color/maheer_emerald_dark</item>
+        <item name="colorSurface">@color/maheer_surface</item>
+        <item name="colorOnSurface">@color/maheer_text_primary</item>
+        <item name="android:windowBackground">@color/maheer_canvas</item>
+        <item name="android:statusBarColor">@color/maheer_canvas</item>
+        <item name="android:navigationBarColor">@color/maheer_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
